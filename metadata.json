@@ -1,0 +1,5 @@
+{
+  "name": "BackendGenie",
+  "description": "An AI-powered tool that analyzes your React frontend source code (via ZIP upload) and automatically generates a compatible Node.js/Express backend API structure.",
+  "requestFramePermissions": []
+}
